@@ -1,0 +1,2 @@
+raw_records,unique_customers_after_dedupe,duplicate_records_removed,dedupe_reduction_pct,clusters_with_duplicates
+308,220,88,28.57,77
